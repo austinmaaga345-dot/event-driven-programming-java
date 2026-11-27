@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" alignment="TOP_LEFT" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.university.DashboardController">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+    <Label text="University Dashboard" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    <HBox spacing="10">
+        <Label text="Total students:" style="-fx-font-weight: bold;"/>
+        <Label fx:id="studentCountLabel" text="0"/>
+    </HBox>
+    <HBox spacing="10">
+        <Label text="Last refreshed:" style="-fx-font-weight: bold;"/>
+        <Label fx:id="lastUpdatedLabel" text="never"/>
+    </HBox>
+    <HBox spacing="10">
+        <Label text="Database:" style="-fx-font-weight: bold;"/>
+        <Label fx:id="dbStatusLabel" text="Not checked yet"/>
+    </HBox>
+    <Label text="Auto-refreshes every 5 seconds." style="-fx-text-fill: gray;"/>
+</VBox>
